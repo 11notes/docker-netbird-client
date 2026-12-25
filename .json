@@ -3,7 +3,7 @@
   "name": "netbird-client",
   "root": "/netbird",
   "semver": {
-    "version": "0.85.2"
+    "version": "0.86.0"
   },
   "readme": {
     "description": "run netbird client",
